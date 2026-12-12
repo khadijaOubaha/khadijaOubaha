@@ -6,7 +6,7 @@ I'm interested in software development, DevOps, microservices, and artificial in
 
 ## 🎯 Currently looking for a PFE internship
 
-I'm a Software Engineering student looking for a **PFE (end-of-studies internship)** starting **[month/year]**, for **[duration, e.g. 6 months]**. I'm interested in DevOps / CI-CD, microservices, and full-stack development.
+I'm a Software Engineering student looking for a **PFE (end-of-studies internship)** starting **02/2027**, for **4 months**. I'm interested in DevOps / CI-CD, microservices, and full-stack development.
 
 
 ## 🌸 About Me
@@ -22,7 +22,10 @@ What I've worked on:
 
 ## 🎓 Education
 
-- **Engineering degree in Software Engineering**, IT Center of Excellence, FSA Agadir (2024 – present)
+## 🎓 Education
+
+- **Master in Software Engineering**, IT Center of Excellence, FSA Agadir (2025 – present)
+- **Bachelor's degree (Licence) in Software Engineering**, IT Center of Excellence, FSA Agadir (2024 – 2025)
 - **DUT in Computer Engineering**, École Supérieure de Technologie, Essaouira (2022 – 2024)
 
 ## 🛠️ Technical Skills
